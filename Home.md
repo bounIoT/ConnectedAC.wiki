@@ -1,33 +1,32 @@
 
 # Description of the project
 
-Describe your project here ...
+Automatically controlled air conditioner system which turns on and off the air conditioner depending on the instantaneous weather.
 
 # Team Members
 
-Introduce yourself shortly... 
-
-# Repository Structure 
-### Please put the codes under the following folders. 
-* Node: Code for embedded processing and connectivity
-* Cloud: Code for cloud
-* UI: Code for user interface(s)
-* Figures
-   * Screenshot(s) of UI 
-   * Hardware Images used in project
-   * Any necessary figure that makes your project clear
-* Others: Please specify
-
-## Please write all necessary comments on your codes. If you have used an open source code, please give the link only with special thanks to the code owner.
+Çağrı Kılıçoğlu   
+Abdulsamed Bayrakoğlu
 
 ### Hardware setup
-Components and boards that you use. Specify board-component connections by writing pin-to-pin connections. Experienced students may prefer drawing schematics.
+
+Components Used:    
+- IR sender   
+- ESP 8266
+
+Connections: 
+
+- IR sender GND  to ESP 8266   
+- IR sender V to ESP 8266 D7
 
 ### Flow of data 
-Draw flow of data in your **implementation**. At each node, specify the name of the code that processes the input data and produces the output. Note that the code name, input data name, output name must be consistent with the names at the Code part.
+
+Instantaneous weather is coming to the ESP 8266 every five minutes.   
+If the temperature is above a certain level ESP 8266 send ON signal to the air conditioner via IR sender
+If the temperature is below a certain level ESP 8266 send OFF signal to the air conditioner via IR sender
+
 
 ### Development Environment
-In this part, describe your development environment. Mainly,
-* Development Operating System such as ubuntu 16.04.1
-* Development tools(nodeJs, react, node-RED etc., mongoDB) with exact version such as node-RED v0.17
-* System Configurations for each file existing in Repository
+
+Development Operating System: MacOS High Sierra 10.13.4   
+Development tool: nodeJs
